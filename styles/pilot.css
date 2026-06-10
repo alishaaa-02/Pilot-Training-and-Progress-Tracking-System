@@ -1,0 +1,177 @@
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+    background-color: #f4f6f9;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #003366;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* All Sections */
+section {
+    min-height: 100vh;
+    padding: 50px;
+    text-align: center;
+}
+
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin: 30px 0;
+}
+
+.content ul {
+    text-align: left;
+    line-height: 2;
+}
+
+.content img {
+    width: 500px;
+    border-radius: 15px;
+}
+
+/* Different Backgrounds */
+.page-one {
+    background-color: #eaf4ff;
+}
+
+.page-two {
+    background-color: #ffffff;
+}
+
+.page-three {
+    background-color: #eefaf0;
+}
+
+.page-four {
+    background-color: #fff8e7;
+}
+
+.page-five {
+    background-color: #f9f0ff;
+}
+
+
+/* Headings */
+h1 {
+    color: #003366;
+    font-size: 40px;
+}
+
+h2 {
+    color: #555;
+}
+
+/* Paragraphs */
+p {
+    font-size: 18px;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Lists */
+ul {
+    list-style-type: square;
+    display: inline-block;
+    text-align: left;
+    margin: 20px;
+}
+
+li {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+/* Images */
+img {
+    width: 60%;
+    max-width: 700px;
+    border-radius: 12px;
+    margin-top: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 25px;
+    background-color: #003366;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #ffd700;
+    color: black;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    section {
+        padding: 30px 20px;
+    }
+
+    img {
+        width: 90%;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    p,
+    li {
+        font-size: 16px;
+    }
+}
+
+/* Footer */
+
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: left;
+    padding: 30px 20px;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 16px;
+}
+

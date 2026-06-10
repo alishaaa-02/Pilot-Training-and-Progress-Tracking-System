@@ -1,0 +1,1 @@
+console.log("SkyTrack Aviation Academy Loaded Successfully!");
